@@ -21,8 +21,9 @@
 .feature-card a:not(.project-title-link):hover, .contact-list a:hover, .footer-links a:hover, .timeline-desc a:hover {
   color: #d9e0ff; text-decoration-color: currentColor;
 }
-.project-title-link { color: #e2e7ff; text-decoration: none; transition: color .18s ease; }
-.project-title-link:hover { color: #aebdff; text-decoration: underline; text-underline-offset: 4px; }
+.project-title-link { color: #7fd8ff; text-decoration: underline; text-decoration-color: rgba(127,216,255,.4); text-underline-offset: 4px; transition: color .18s ease, text-decoration-color .18s ease; }
+.project-title-link::after { content: " \2197"; font-size: .8em; }
+.project-title-link:hover { color: #c4efff; text-decoration-color: currentColor; }
 .info-card-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; margin-top:2.5rem; }
 .info-card { height:100%; }
 .info-card h2 { margin:.85rem 0 .8rem; font-size:1.35rem; }
@@ -250,7 +251,7 @@
       <div class="feature-card"><span class="tag">Community Game</span><h3><a class="project-title-link" href="https://minewdjhu.github.io/Minewdjhu/" target="_blank" rel="noopener noreferrer">The Minewdjhu Economy Stock Market Game</a></h3><p>A fictional Minewdjhu economy with MWD and player-created coins, profiles, leaderboards, achievements, events, changing stock charts, arcades, and casino-style games. It uses usernames and numeric PIN login rather than passwords, does not use real money, and is designed to give the community activities, events, a shop, and reasons to follow project launches.</p></div>
       <div class="feature-card"><span class="tag">Game Development</span><h3>MWD 6: The Best GTA Spin-off Ever Made</h3><p>A deliberately ridiculous Minewdjhu-made GTA-style game with an explorable world, vehicles, missions, characters, police, radio, comedy, and a fully voice-acted cast. Even the sound effects are intended to be made by my own voice, from engines to “pew pew pew”.</p></div>
       <div class="feature-card"><span class="tag">AI Simulation</span><h3>Minewdjhu Jr: An Autonomous AI With His Own Town</h3><p>A small autonomous AI character living in a tiny town of his own, with needs, moods, a job, a cat, and hobbies. He researches online, builds his own GitHub projects, paints, composes, and takes jungle-island holidays when worn out. Viewers can walk his world, leave messages and gifts, and become familiar to him, all running on a home server with no paid services.</p></div>
-      <div class="feature-card"><span class="tag">Training Game</span><h3><a class="project-title-link" href="https://minewdjhu.github.io/GHOST-DRILL/" target="_blank" rel="noopener noreferrer">Ghost Drill: A Phasmophobia Training Game</a></h3><p>A mini Phasmophobia trainer that lives as a single HTML page on GitHub Pages, drilling evidence, ghost tells, speeds, and myths. It has Easy to Insane difficulties, hints, timed and Nightmare modes, daily challenges, prestige, achievements, friends, and leaderboards, with accounts (username and 6-digit PIN) synced through my server.</p></div>
+      <div class="feature-card"><span class="tag">Training Game</span><h3><a class="project-title-link" href="https://minewdjhu.github.io/phasmo-academy/" target="_blank" rel="noopener noreferrer">Phasmo Academy &ndash; Phasmophobia Trainer</a></h3><p>A mini Phasmophobia trainer that lives as a single HTML page on GitHub Pages, drilling evidence, ghost tells, speeds, and myths. It has Easy to Insane difficulties, hints, timed and Nightmare modes, daily challenges, prestige, achievements, friends, and leaderboards, with accounts (username and 6-digit PIN) synced through my server.</p></div>
     </div>
   </div>
 </section>
