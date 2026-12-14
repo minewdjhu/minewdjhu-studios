@@ -3,491 +3,206 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Minewdjhu Studios</title>
-<meta name="description" content="Minewdjhu Studios is the company behind Jack Henderson's Minewdjhu - the streams, the story, and the tools that keep it running.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<title>Minewdjhu Studios | Jack Henderson, streamer and creator</title>
+<meta name="description" content="Minewdjhu is a UK Twitch and YouTube streamer building an interactive community, with playable games, creator tools and charity streams. Minewdjhu Studios is the company behind it.">
+<link rel="canonical" href="https://minewdjhu.github.io/minewdjhu-studios/">
+<meta name="theme-color" content="#0c0e1c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Minewdjhu Studios">
+<meta property="og:title" content="Minewdjhu Studios | Streaming that stays personal">
+<meta property="og:description" content="UK streamer Jack Henderson (Minewdjhu): live streams, playable community games, creator tools and charity streams.">
+<meta property="og:url" content="https://minewdjhu.github.io/minewdjhu-studios/">
+<meta property="og:image" content="https://minewdjhu.github.io/minewdjhu-studios/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Minewdjhu Studios | Streaming that stays personal">
+<meta name="twitter:description" content="UK streamer Jack Henderson (Minewdjhu): live streams, playable community games, creator tools and charity streams.">
+<meta name="twitter:image" content="https://minewdjhu.github.io/minewdjhu-studios/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-
-<style>
-/* Small, targeted presentation fixes for the updated content. */
-:root { --link-accent: #a9b8ff; }
-.feature-card a:not(.project-title-link), .contact-list a, .footer-links a, .timeline-desc a {
-  color: #aebdff; text-decoration-color: rgba(174,189,255,.45); text-underline-offset: 3px;
-  transition: color .18s ease, text-decoration-color .18s ease;
-}
-.feature-card a:not(.project-title-link):hover, .contact-list a:hover, .footer-links a:hover, .timeline-desc a:hover {
-  color: #d9e0ff; text-decoration-color: currentColor;
-}
-.project-title-link { color: #7fd8ff; text-decoration: underline; text-decoration-color: rgba(127,216,255,.4); text-underline-offset: 4px; transition: color .18s ease, text-decoration-color .18s ease; }
-.project-title-link::after { content: " \2197"; font-size: .8em; }
-.project-title-link:hover { color: #c4efff; text-decoration-color: currentColor; }
-.info-card-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; margin-top:2.5rem; }
-.info-card { height:100%; }
-.info-card h2 { margin:.85rem 0 .8rem; font-size:1.35rem; }
-.info-card p:last-child { margin-bottom:0; }
-.platform-grid .feature-card { min-width:0; }
-#team .team-grid { align-items:stretch; }
-#team .pass { height:100%; box-sizing:border-box; }
-.playable-hint { font-size:.95rem; color:#aebdff; }
-@media (max-width:700px) { .info-card-grid { grid-template-columns:1fr; } }
-</style>
-
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="index.html" class="logo">
-      MINEWDJHU STUDIOS <span class="tag">EST. 2024</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#story">Story</a></li>
-      <li><a href="#playable">Playable</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#infrastructure">Infrastructure</a></li>
-      <li><a href="#lore">Lore Archive</a></li>
-      <li><a href="#youtube-gateway">YouTube Hub</a></li>
-      <li><a href="#team">Team</a></li>
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="terms.html">Terms of Service</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+ <div class="wrap">
+  <a href="#top" class="logo"><img src="favicon.svg" alt="" width="30" height="30">Minewdjhu Studios <small>since 2015</small></a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+   <li><a href="#story">Story</a></li><li><a href="#watch">Watch</a></li><li><a href="#playable">Playable</a></li><li><a href="#projects">Projects</a></li><li><a href="#team">Team</a></li>
+   <li><a class="nav-cta" href="#work">Work with us</a></li>
+  </ul>
+ </div>
 </nav>
 
-<!-- ===================== HERO ===================== -->
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Now Boarding &middot; Minewdjhu</span>
-      <h1>Minewdjhu started with an old camera when Jack was seven. It's grown into a stream, a studio, and a handful of people trying to do it properly.</h1>
-      <p class="lead">
-        Minewdjhu Studios is the company built around it - the rights,
-        the tools, and the team that keeps it running. This page covers
-        both the story and the studio.
-      </p>
-      <div class="hero-ctas">
-        <!-- Update this link to your actual livestream platform -->
-        <a href="https://www.twitch.tv/minewdjhu" class="btn btn-primary">Watch Live on Twitch</a>
-        <a href="#story" class="btn btn-ghost">Read the Story</a>
-      </div>
-    </div>
-
-    <img src="hero.jpg" alt="Jack Henderson / Minewdjhu" class="photo-slot hero-photo" style="border:none;object-fit:cover;">
+<main id="main">
+<header class="hero" id="top"><div class="wrap">
+ <div class="hero-grid">
+  <div>
+   <p class="hero-name">Jack Henderson, streamer and creator</p>
+   <h1>Streaming that stays personal, however big it grows.</h1>
+   <p class="lead">Minewdjhu started with an old camera when I was seven. It's grown into a stream, a studio, and a small team trying to do it properly. Minewdjhu Studios is the company built around it: the rights, the tools, and the people who keep it running.</p>
+   <div class="hero-ctas"><a class="btn btn-primary" href="https://www.twitch.tv/minewdjhu" rel="noopener">Watch live on Twitch</a><a class="btn btn-ghost" href="#work">Work with us</a></div>
   </div>
-</header>
-
-<!-- ===================== STORY ===================== -->
-<section class="section" id="story">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">The Story So Far</span>
-      <h2>From Jackumentaries to Minewdjhu</h2>
-      <p>
-        Minewdjhu's content has always leaned on personality over polish
-        - the same reactive, self-deprecating energy and a chat
-        that gets treated like part of the cast, whatever game happens
-        to be on that day. Here's how it started.
-      </p>
-    </div>
-
-    <div class="timeline">
-
-      <div class="timeline-row">
-        <span class="timeline-date">Age 7</span>
-        <div>
-          <h3 class="timeline-title">The first camera</h3>
-          <p class="timeline-desc">
-            Jack starts filming on an old camera under the name
-            <strong>minewdjh</strong>, calling the videos
-            <em>Jackumentaries</em>.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-row">
-        <span class="timeline-date">06 Aug 2018</span>
-        <div>
-          <h3 class="timeline-title">Minewdjhu is born</h3>
-          <p class="timeline-desc">
-            After losing his old Roblox account, Jack rebuilds under a
-            new name - and this time it sticks. Each part of it
-            means something:
-          </p>
-
-          <div class="breakdown">
-            <div class="breakdown-item">
-              <span class="breakdown-letters">MINE</span>
-              <span class="breakdown-word">Minecraft</span>
-            </div>
-            <div class="breakdown-item">
-              <span class="breakdown-letters">W</span>
-              <span class="breakdown-word">Win</span>
-            </div>
-            <div class="breakdown-item">
-              <span class="breakdown-letters">DJ</span>
-              <span class="breakdown-word">Disc jockey</span>
-            </div>
-            <div class="breakdown-item">
-              <span class="breakdown-letters">JH</span>
-              <span class="breakdown-word">Jack Henderson</span>
-            </div>
-            <div class="breakdown-item">
-              <span class="breakdown-letters">U</span>
-              <span class="breakdown-word">Ultimate</span>
-            </div>
-          </div>
-
-          <p class="timeline-desc">
-            <strong>MINE</strong> was Minecraft, Jack's favourite game at
-            the time - he sank hours into a world called
-            <a href="https://www.youtube.com/watch?v=PIsjkJ065OE&amp;t=7118s" target="_blank" rel="noopener noreferrer">H&amp;H, which he later revisited on stream</a>.
-            <strong>W</strong> was win, for a belief that everyone's good
-            at their own thing. <strong>DJ</strong> stands for disc jockey, the job Jack dreamed of doing when he was younger. <strong>JH</strong>
-            is simply his initials. And <strong>U</strong> was added at
-            the end on his mum's suggestion.
-          </p>
-
-          <blockquote class="quote">
-            "I remember when I was upset about losing my account and my
-            mum helped me create another. She decided I could put U at
-            the end of my name, which would stand for Ultimate."
-            <cite>- Jack, on choosing the name</cite>
-          </blockquote>
-        </div>
-      </div>
-
-      <div class="timeline-row">
-        <span class="timeline-date">2019</span>
-        <div>
-          <h3 class="timeline-title">Spreading the word</h3>
-          <p class="timeline-desc">
-            Always determined to show off his channel in any way possible,
-            Jack designed, wore, and sold custom merch - even proudly
-            wearing it to his last day of primary school.
-          </p>
-          <div style="margin-top: 1rem;">
-            <img src="primary-school-merch.jpg" alt="Jack in primary school merch" style="width:100%; max-width:500px; border-radius:8px; object-fit:cover;">
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-row">
-        <span class="timeline-date">14 Jul 2020</span>
-        <div>
-          <h3 class="timeline-title">First video</h3>
-          <p class="timeline-desc">
-            <a href="https://www.youtube.com/watch?v=sdKzgBfcOKo" target="_blank" rel="noopener noreferrer">Fortnite Gameplay: Episode 1</a>
-            goes up during the first COVID lockdown, while Jack's in
-            Year 6.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-row">
-        <span class="timeline-date">9 Apr 2026</span>
-        <div>
-          <h3 class="timeline-title">Back on stream</h3>
-          <p class="timeline-desc">
-            Jack returns with
-            <a href="https://www.youtube.com/watch?v=FQYOjyafOcY&amp;t=1529s" target="_blank" rel="noopener noreferrer">Hang Out &amp; Chat</a>,
-            a fresh start after a hard few months, and decides to put
-            the work in properly this time.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-row">
-        <span class="timeline-date">Three months later</span>
-        <div>
-          <h3 class="timeline-title">Twitch Affiliate</h3>
-          <p class="timeline-desc">
-            Jack becomes a paid Twitch affiliate partner - three
-            months of consistent streaming, not a lucky break.
-          </p>
-        </div>
-      </div>
-
-    </div>
+  <div class="hero-photo">
+   <img src="hero.jpg" alt="Jack Henderson in a straw hat, wide-eyed at the camera" width="800" height="960" fetchpriority="high">
+   <span class="status-pill unk" id="live-pill"><i></i><span>On Twitch</span></span>
   </div>
-</section>
+ </div>
+ <ul class="milestones">
+  <li><b>2015</b>Recorded my first videos</li>
+  <li><b>2020</b>Uploaded my first YouTube video</li>
+  <li><b>2026</b>Started streaming properly, became a Twitch Affiliate</li>
+ </ul>
+</div></header>
 
-<!-- ===================== MINEWDJHU STUDIOS ===================== -->
-<section class="section alt">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">The Company Behind It</span>
-      <h2>Minewdjhu Studios</h2>
-      <p>
-        Minewdjhu Studios is the parent company behind Minewdjhu. It
-        holds the rights and likeness to the name, and runs the tools,
-        projects, and small team that keep the channel moving day to
-        day.
-      </p>
-      <p>
-        The Studio also keeps an informal, non-paid partnership with
-        <strong>SoundSightUK</strong>, a separate Audio Visual company also run by
-        Jack.
-      </p>
-    </div>
+<section class="section" id="story"><div class="wrap">
+ <div class="section-head"><span class="kicker">The story so far</span><h2>From Jackumentaries to Minewdjhu</h2>
+ <p>My content has always leaned on personality over polish: the same reactive, self-deprecating energy and a chat that gets treated like part of the cast, whatever game happens to be on that day. Here's how it started.</p></div>
+ <ol class="timeline">
+  <li><span class="t-date">2015 &middot; Age 7</span><h3>The first camera</h3><p>I start filming on an old camera under the name <i>minewdjh</i>, calling the videos <i>Jackumentaries</i>.</p></li>
+  <li><span class="t-date">6 Aug 2018</span><h3>Minewdjhu is born</h3>
+   <p>After losing my old Roblox account, I rebuild under a new name, and this time it sticks. Every part of it means something:</p>
+   <div class="breakdown"><div><b>MINE</b><span>Minecraft</span></div><div><b>W</b><span>Win</span></div><div><b>DJ</b><span>Disc jockey</span></div><div><b>JH</b><span>Jack Henderson</span></div><div><b>U</b><span>Ultimate</span></div></div>
+   <p>Minecraft was my favourite game at the time. I sank hours into a world called <a href="https://www.youtube.com/watch?v=PIsjkJ065OE&amp;t=7118s" rel="noopener">H&amp;H</a>, which I later revisited on stream. W was for win, because I believe everyone's good at their own thing. DJ is the job I dreamed of doing when I was younger. JH is just my initials, and the U was added at the end on my mum's suggestion.</p>
+   <p>I remember being upset about losing my account, and my mum helped me create another. She decided I could put U at the end of my name, which would stand for Ultimate.</p></li>
+  <li><span class="t-date">2019</span><h3>Spreading the word</h3><p>Always determined to show off my channel in any way possible, I designed, wore and sold custom merch. I even wore it on my last day of primary school.</p>
+   <figure class="merch"><img src="primary-school-merch.jpg" alt="Young Jack in a hand-decorated Minewdjhu t-shirt" loading="lazy" width="816" height="1020"><figcaption>The original Minewdjhu merch.</figcaption></figure></li>
+  <li><span class="t-date">14 Jul 2020</span><h3>First YouTube video</h3><p><a href="https://www.youtube.com/watch?v=sdKzgBfcOKo" rel="noopener">Fortnite Gameplay: Episode 1</a> goes up during the first COVID lockdown, while I'm in Year 6.</p></li>
+  <li><span class="t-date">9 Apr 2026</span><h3>Back on stream</h3><p>I return with <a href="https://www.youtube.com/watch?v=FQYOjyafOcY&amp;t=1529s" rel="noopener">Hang Out &amp; Chat</a>, a fresh start after a hard few months, and decide to put the work in properly this time.</p></li>
+  <li><span class="t-date">Summer 2026</span><h3>Twitch Affiliate</h3><p>I become a paid Twitch Affiliate after three months of consistent streaming. It wasn't a lucky break.</p></li>
+ </ol>
+ <blockquote class="quote">Ever since I started watching YouTubers, I wanted to change the game. I noticed that all the YouTubers were entertaining, but they were missing the interactiveness that comes with being small. My plan has been the same from the start: create a community that can still feel interactable and unique, no matter how big it gets.<cite>Jack Henderson</cite></blockquote>
+</div></section>
+
+<section class="section alt" id="watch"><div class="wrap">
+ <div class="section-head"><span class="kicker">Watch and join in</span><h2>Find Minewdjhu</h2>
+ <p>Twitch is the best place to watch live. YouTube keeps full streams and edited VODs, and TikTok is home to short clips. The aim is to make it easy to follow along, catch up and take part.</p></div>
+ <div class="watch-grid">
+  <div class="panel"><div class="panel-top"><b>Live on Twitch</b></div>
+   <div class="embed"><button id="twitch-load" type="button"><span class="play-dot"></span>Load the stream</button></div>
+   <p class="fine" id="next-stream">Streams Mon, Thu, Fri and Sat, 8pm to 11pm UK time.</p></div>
+  <div class="panel"><div class="panel-top"><b>On YouTube</b><span class="fine" id="yt-label">Featured video</span></div>
+   <div class="embed" id="yt-embed"></div>
+   <p class="fine"><a href="https://www.youtube.com/@minewdjhu" rel="noopener">See all videos on YouTube</a></p></div>
+ </div>
+ <div class="grid">
+  <div class="card"><span class="tag">Live streaming</span><h3>Twitch</h3><p>My preferred platform for live streams, chat and community events.</p><a class="btn btn-ghost" href="https://www.twitch.tv/minewdjhu" rel="noopener">twitch.tv/minewdjhu</a></div>
+  <div class="card"><span class="tag">Full streams and edits</span><h3>YouTube</h3><p>Full live VODs, segmented and edited VODs, and Shorts, so you can watch a whole stream or just the best parts.</p><a class="btn btn-ghost" href="https://www.youtube.com/@minewdjhu" rel="noopener">@minewdjhu</a></div>
+  <div class="card"><span class="tag">Short-form video</span><h3>TikTok</h3><p>Short clips and highlights from streams, made for quick viewing.</p><a class="btn btn-ghost" href="https://www.tiktok.com/@minewdjhuoff" rel="noopener">@minewdjhuoff</a></div>
+  <div class="card"><span class="tag">Schedule</span><h3>Streaming schedule</h3><p>Thursday, Friday, Saturday and Monday, 8pm to 11pm UK time. From October to December there's also a seasonal Sunday Movie Night where viewers choose the film.</p></div>
+  <div class="card"><span class="tag">Community impact</span><h3>Charity streams</h3><p>I use my platforms to support charities. At my first charity stream I had around 550 YouTube subscribers, 70 Twitch followers and 200 TikTok followers, and raised &pound;75 for the cause. The point is to use the community for something positive, not just entertainment.</p></div>
+ </div>
+</div></section>
+
+<section class="section" id="playable"><div class="wrap">
+ <div class="section-head"><span class="kicker">Play</span><h2>Playable projects</h2>
+ <p>Games and tools you can open in your browser right now, plus what's being built next. Accounts need only a username and password: no email, no real name, and nothing collected from your other accounts. See the <a href="privacy.html">Privacy Policy</a> for details.</p></div>
+ <div class="play-grid">
+  <article class="play-card"><span class="tag live">Play now</span><h3>The Minewdjhu Economy Stock Market Game</h3>
+   <p>A fictional Minewdjhu economy with MWD and player-created coins, profiles, leaderboards, achievements, events, changing stock charts, arcades and casino-style games. It uses no real money, and gives the community activities, events, a shop and reasons to follow project launches.</p>
+   <a class="btn btn-primary" href="https://minewdjhu.github.io/Minewdjhu/" rel="noopener">Play the Stock Market Game</a></article>
+  <article class="play-card"><span class="tag live">Play now</span><h3>Phasmo Academy</h3>
+   <p>A Phasmophobia trainer that lives as a single web page, drilling evidence, ghost tells, speeds and myths. It has Easy to Insane difficulties, hints, timed and Nightmare modes, daily challenges, prestige, achievements, friends and leaderboards, with accounts synced through my server.</p>
+   <a class="btn btn-primary" href="https://minewdjhu.github.io/phasmo-academy/" rel="noopener">Play Phasmo Academy</a></article>
+ </div>
+ <h3 class="sub-head">In development</h3>
+ <div class="grid">
+  <div class="card"><span class="tag dev">In development</span><h3>MWD OS: An Operating System Nobody Asked For</h3><p>An operating system concept intended to run on its own hardware, with a desktop, apps, games, MWD services and deliberately unnecessary Minewdjhu features. It's an experiment in how far "I wonder if I could build that" can go.</p></div>
+  <div class="card"><span class="tag dev">In development</span><h3>MWD 6: The Best GTA Spin-off Ever Made</h3><p>A deliberately ridiculous Minewdjhu-made GTA-style game with an explorable world, vehicles, missions, police, radio, comedy and a fully voice-acted cast. Even the sound effects are meant to be made with my own voice, from engines to "pew pew pew".</p></div>
+  <div class="card"><span class="tag dev">In development</span><h3>Minewdjhu Jr: An Autonomous AI With His Own Town</h3><p>A small autonomous AI character living in a tiny town, with needs, moods, a job, a cat and hobbies. He researches online, builds his own GitHub projects, paints, composes and takes jungle-island holidays when worn out. Viewers can walk his world, leave messages and gifts, all running on a home server with no paid services.</p></div>
+ </div>
+</div></section>
+
+<section class="section alt" id="projects"><div class="wrap">
+ <div class="section-head"><span class="kicker">Projects and builds</span><h2>What I'm building</h2>
+ <p>Viewer experience is at the heart of what I do. I can have up to ten projects in development at once because I want Minewdjhu to be more than somewhere to watch a stream: a place where people can take part, contribute and feel involved. These projects support that, alongside my experiments in software and robotics.</p></div>
+ <div class="grid">
+  <div class="card"><span class="tag dev">Coming 2027</span><h3>Something BIG</h3><p>A new story project set three years after the original incident, with details kept under wraps for now. It will be hosted mainly under Minewdjhu Studios and developed in partnership with SoundSightUK, with time taken to get it right.</p></div>
+  <div class="card"><span class="tag">Video automation</span><h3>Stream Shorts Automation</h3><p>Finds moments from streams, builds each clip around the stream's personality and context, adds captions and prepares Shorts for YouTube and TikTok. The priority is making clips feel like Minewdjhu, not generic AI content.</p></div>
+  <div class="card"><span class="tag">Video automation</span><h3>StreamVODAutomator</h3><p>Finds the strongest 10 to 40 minutes of a stream using conversation, chat, audio and discussion, then turns that segment into a titled, described YouTube video. It asks: if someone only watched one part of this stream, what should it be?</p></div>
+  <div class="card"><span class="tag">Creator tools</span><h3>MWD Creator Command Center</h3><p>A personal operating system for Minewdjhu that brings projects, streams, goals, tasks, dates and content planning together. Its built-in Stream Radar tracks games, tournaments and creator events, syncing between my computer and laptop through a cloud system connected to my server.</p></div>
+  <div class="card"><span class="tag">Robotics</span><h3>Vessel Bot: Yana's Remote Attendance Robot</h3><p>A mobile telepresence robot that lets Yana remotely attend visits to Scotland. It moves on specialised tracks, sees through a 360-degree VR camera connected to a Meta Quest setup, and communicates with people. Its wooden body houses three speakers.</p></div>
+  <div class="card"><span class="tag">Robotics and AI</span><h3>Project MWD 1.0: A Humanoid Learning Robot</h3><p>A roughly six-foot humanoid robot based on my Roblox avatar, Mr Robot, with working limbs and fingers. The long-term goal is for it to learn from experience, walk, remember people and context, navigate and communicate naturally. The ultimate goal is to make it dance.</p></div>
+ </div>
+
+ <div class="section-head" style="margin-top:4.5rem"><span class="kicker">The company</span><h2>Minewdjhu Studios</h2>
+ <p>Minewdjhu Studios is the parent company behind Minewdjhu. It holds the rights and likeness to the name, and runs the tools, projects and small team that keep the channel moving day to day. It also keeps an informal, non-paid partnership with SoundSightUK, a separate audio-visual company I also run.</p>
+ <p>It isn't just a brand name. It operates out of a real workshop combining hardware engineering, custom audio design and custom-coded broadcast pipelines.</p></div>
+ <div class="grid">
+  <div class="card"><span class="tag">Workshop</span><h3>Hands-on technical builds</h3><p>Custom software, streaming systems, server infrastructure, electronics and robotics, developed around practical needs and experiments that improve the channel or create new ways for the community to take part.</p></div>
+  <div class="card"><span class="tag">Automation</span><h3>The stream architecture</h3><p>Behind broadcasts are custom pipelines, including stream tools, overlays and Discord bots. The bots run privately from my own server, with custom commands to support the community and the channel.</p></div>
+ </div>
+
+ <div class="section-head" style="margin-top:4.5rem"><span class="kicker">MinewdSMP history</span><h2>Interactive lore and saga archive</h2>
+ <p>MinewdSMP is my privately owned Minecraft server, which I run, update and optimise myself. Its history brings together two earlier Realms into one unified world, with the first Realm dating back nearly three years as of 2026. The world has developed its own shared history through community events, disputes, ceremonies and ongoing storylines.</p></div>
+ <div class="grid">
+  <div class="card"><span class="tag">Court cases</span><h3>Community Courtroom</h3><p>MinewdSMP court cases turn player disputes into live, roleplay-driven events. A judge oversees proceedings while a prosecutor presents evidence, the defence responds, witnesses can be heard, and community members can serve as a jury. In some trials jurors vote using physical in-game items.</p>
+   <p><b>The Case of Star:</b> Star was accused of griefing multiple bases, including William's island, and stealing Shulker boxes containing other players' armour. With Star absent, Charlie presented evidence as prosecutor. The jury voted unanimously guilty, and Star was banned.</p>
+   <p><b>The Case of Charlie:</b> The first MinewdSMP case to feature a practising lawyer, Nic, as defence. Charlie faced accusations involving the death of his horse Dinnerbone, alleged griefing and restricted items such as bedrock. Prosecutor Yana argued the case, while Charlie and Nic raised the "John Wick clause" and disputed how the rules applied. The outcome was a negotiated one-week banishment from his current zone.</p></div>
+  <div class="card"><span class="tag">Sagas</span><h3>Server conflicts and memorials</h3><p>Some incidents become longer-running sagas, while others bring the community together. Crystal became known for repeated griefing and attempts to return on alternate accounts. No formal conviction took place because ban evasion and further damage made immediate moderation more practical than waiting for a trial.</p>
+   <p><b>Horsinho the 2nd's funeral:</b> A funeral was held for a horse who had been with me from the beginning. I built the church, grave and portal in four days, keeping the design simple and in line with my wishes. Guests arrived in suits and tuxedos, Yana delivered a speech remembering the horse's bravery and love of flowers, and attendees placed flowers around the grave. The ceremony mixed sincere remembrance with the server's usual chaotic humour.</p></div>
+ </div>
+</div></section>
+
+<section class="section" id="team"><div class="wrap">
+ <div class="section-head"><span class="kicker">The team</span><h2>Meet the management</h2>
+ <p>Minewdjhu Studios is run day to day by four managers who collectively manage, coordinate and organise streams, with a practising lawyer as the Studio's appointed legal representative.</p></div>
+ <div class="team-grid">
+  <div class="person"><div class="avatar">Y</div><h3>Yana</h3><span class="role">Head of Operations and Moderation</span><p>Oversees the other managers, assigns tasks, organises the team, keeps me on track, and makes major organisational decisions behind the scenes while remaining technically equal to the other managers.</p></div>
+  <div class="person"><div class="avatar">M</div><h3>Murza</h3><span class="role">Networking Coordinator, Beauty Manager and Social Media Editor/Promoter</span><p>Builds connections, promotes my content, and manages the social media side of the team.</p></div>
+  <div class="person"><div class="avatar">C</div><h3>Calum</h3><span class="role">Efficiency Manager, Audience Growth Promoter and Production Moderator</span><p>Organises production, directs money and resources towards streams, and promotes side projects by encouraging engagement and directing people towards them.</p></div>
+  <div class="person"><div class="avatar">P</div><h3>Patrick</h3><span class="role">Creative Development and Community Engagement Manager</span><p>Develops ideas for streams, videos and additional projects that often become final content, while boosting interaction and interest across projects.</p></div>
+  <div class="person counsel"><div class="avatar">N</div><h3>Nic</h3><span class="role">Legal Counsel</span><p>A practising lawyer and the Studio's appointed legal representative.</p></div>
+ </div>
+</div></section>
+
+<section class="section alt" id="work"><div class="wrap">
+ <div class="work-grid">
+  <div>
+   <span class="kicker">Work with us</span>
+   <div class="section-head" style="margin-bottom:0"><h2>Build something with Minewdjhu</h2>
+   <p>I run an interactive, community-first stream and build my own games and tools around it. If you're a brand, game developer, charity or fellow creator, I'd like to hear from you.</p></div>
+   <ul class="facts">
+    <li><b>12 hrs a week</b><span>Live on Twitch: Mon, Thu, Fri, Sat, 8pm to 11pm UK</span></li>
+    <li><b>3 platforms</b><span>Twitch, YouTube and TikTok, plus Discord</span></li>
+    <li><b>2 live games</b><span>Built in-house, played by the community</span></li>
+    <li><b>Team of 5</b><span>Four managers and a legal counsel</span></li>
+   </ul>
+   <h3>Ways we can work together</h3>
+   <ul class="ways">
+    <li><b>Sponsored and featured streams</b> with real viewer interaction</li>
+    <li><b>Game and app launches</b> played live with chat</li>
+    <li><b>Interactive tie-ins</b>, because I build my own community games and tools</li>
+    <li><b>Charity and community events</b></li>
+    <li><b>Creator collaborations</b></li>
+   </ul>
+   <p class="fine">Current audience figures and analytics are available on request.</p>
   </div>
-</section>
-
-<!-- ===================== PLAYABLE PROJECTS ===================== -->
-<section class="section" id="playable">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Play &amp; Explore</span>
-      <h2>Playable Projects</h2>
-      <p>These are the projects you can play, try, or follow as they come together, from games and simulations to training tools.</p>
-      <p class="playable-hint">Click a project's title to open it. That's where the links to each project live.</p>
-    </div>
-    <div class="project-grid">
-      <div class="feature-card"><span class="tag">Playable</span><h3>MWD OS: An Operating System Nobody Asked For</h3><p>An operating system concept intended to run on its own hardware, with a desktop, apps, games, MWD services, and deliberately unnecessary Minewdjhu features. It is an experiment in seeing how far a question like “I wonder if I could build that” can go.</p></div>
-      <div class="feature-card"><span class="tag">Studio Production</span><h3>Something BIG Is Coming Next Year</h3><p>A new story project set three years after the original incident, with details being kept under wraps for now. It is planned to be hosted mainly under Minewdjhu Studios and developed in partnership with SoundSightUK, with time taken to get it right.</p></div>
-      <div class="feature-card"><span class="tag">Community Game</span><h3><a class="project-title-link" href="https://minewdjhu.github.io/Minewdjhu/" target="_blank" rel="noopener noreferrer">The Minewdjhu Economy Stock Market Game</a></h3><p>A fictional Minewdjhu economy with MWD and player-created coins, profiles, leaderboards, achievements, events, changing stock charts, arcades, and casino-style games. It uses usernames and numeric PIN login rather than passwords, does not use real money, and is designed to give the community activities, events, a shop, and reasons to follow project launches.</p></div>
-      <div class="feature-card"><span class="tag">Game Development</span><h3>MWD 6: The Best GTA Spin-off Ever Made</h3><p>A deliberately ridiculous Minewdjhu-made GTA-style game with an explorable world, vehicles, missions, characters, police, radio, comedy, and a fully voice-acted cast. Even the sound effects are intended to be made by my own voice, from engines to “pew pew pew”.</p></div>
-      <div class="feature-card"><span class="tag">AI Simulation</span><h3>Minewdjhu Jr: An Autonomous AI With His Own Town</h3><p>A small autonomous AI character living in a tiny town of his own, with needs, moods, a job, a cat, and hobbies. He researches online, builds his own GitHub projects, paints, composes, and takes jungle-island holidays when worn out. Viewers can walk his world, leave messages and gifts, and become familiar to him, all running on a home server with no paid services.</p></div>
-      <div class="feature-card"><span class="tag">Training Game</span><h3><a class="project-title-link" href="https://minewdjhu.github.io/phasmo-academy/" target="_blank" rel="noopener noreferrer">Phasmo Academy &ndash; Phasmophobia Trainer</a></h3><p>A mini Phasmophobia trainer that lives as a single HTML page on GitHub Pages, drilling evidence, ghost tells, speeds, and myths. It has Easy to Insane difficulties, hints, timed and Nightmare modes, daily challenges, prestige, achievements, friends, and leaderboards, with accounts (username and 6-digit PIN) synced through my server.</p></div>
-    </div>
+  <div id="contact">
+   <h3 style="font-size:1.5rem;margin-bottom:1.2rem">Get in touch</h3>
+   <a class="btn btn-warm" href="mailto:minewdjhuoff@outlook.com" style="margin-bottom:1.6rem">minewdjhuoff@outlook.com</a>
+   <ul class="contact-list">
+    <li><b>Managed by</b> Yana, Murza, Calum and Patrick</li>
+    <li><b>YouTube</b> <a href="https://www.youtube.com/@minewdjhu" rel="noopener">@minewdjhu</a></li>
+    <li><b>Twitch</b> <a href="https://www.twitch.tv/minewdjhu" rel="noopener">minewdjhu</a></li>
+    <li><b>TikTok</b> <a href="https://www.tiktok.com/@minewdjhuoff" rel="noopener">@minewdjhuoff</a></li>
+    <li><b>Instagram</b> <a href="https://www.instagram.com/minewdjhu" rel="noopener">@minewdjhu</a></li>
+    <li><b>Discord</b> <a href="https://discord.gg/8HUw8Yy3ZR" rel="noopener">Join the community</a></li>
+   </ul>
   </div>
-</section>
+ </div>
+</div></section>
+</main>
 
-<!-- ===================== PROJECTS ===================== -->
-<section class="section" id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Projects &amp; Builds</span>
-      <h2>What I'm building</h2>
-      <p>Viewer experience is at the heart of what I do. I can have up to ten projects in development at once because I want Minewdjhu to be more than somewhere to watch a stream: I want it to be a place where people can take part, contribute, and feel involved in a community. These projects support that goal, alongside my experiments in software and robotics.</p>
-    </div>
-    <div class="project-grid">
-      <div class="feature-card"><span class="tag">Video Automation</span><h3>Stream Shorts Automation</h3><p>Finds moments from streams, builds each clip around the stream's personality and context, adds captions, and prepares Shorts for YouTube and TikTok. The priority is making clips feel like Minewdjhu, not generic AI content.</p></div>
-      <div class="feature-card"><span class="tag">Video Automation</span><h3>StreamVODAutomator: Finding The Stream Within The Stream</h3><p>Finds the strongest 10 to 40 minutes of a stream using conversation, chat, audio, and discussion, then turns that segment into a titled, described YouTube video. It asks: if someone only watched one part of this stream, what should it be?</p></div>
-      <div class="feature-card"><span class="tag">Creator Tools</span><h3>MWD Creator Command Center: Stream Radar Built In</h3><p>A personal operating system for Minewdjhu that brings projects, streams, goals, tasks, dates, content planning, and external events together. Its built-in Stream Radar tracks games, tournaments, and creator events, syncing between my computer and laptop through a cloud system connected to my server, so streaming opportunities surface without relying on memory.</p></div>
-      <div class="feature-card"><span class="tag">Robotics</span><h3>Vessel Bot: Yana's Remote Attendance Robot</h3><p>A mobile telepresence robot designed to let Yana remotely attend visits to Scotland, move around on specialised tracks, see through a 360-degree VR camera connected to a Meta Quest setup, and communicate with people. Its larger wooden body houses three speakers, with conduit helping keep the wiring secure.</p></div>
-      <div class="feature-card"><span class="tag">Robotics &amp; AI</span><h3>Project MWD 1.0: A Humanoid Learning Robot</h3><p>A roughly six-foot humanoid robot based on my Roblox avatar, Mr Robot, with working limbs and fingers. The long-term goal is for it to learn from experience, walk, interact, remember people and context, navigate, and communicate naturally using a broad collection of sensors. The ultimate goal is to make it dance.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== STUDIOS & INFRASTRUCTURE ===================== -->
-<section class="section alt" id="infrastructure">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Technical Backbone</span>
-      <h2>Studios &amp; Infrastructure</h2>
-      <p>
-        Minewdjhu Studios isn't just a brand name; it operates out of a real workshop combining hardware engineering, custom audio design, and custom-coded broadcast pipelines.
-      </p>
-    </div>
-
-    <div class="project-grid">
-      <div class="feature-card">
-        <span class="tag">Workshop</span>
-        <h3>Hands-on Technical Builds</h3>
-        <p>Much of the technical work supports Minewdjhu directly: custom software, streaming systems, server infrastructure, electronics, and robotics. Projects are developed around practical needs and experiments that can improve the channel or create new ways for the community to participate.</p>
-      </div>
-
-      <div class="feature-card">
-        <span class="tag">Automation</span>
-        <h3>The Stream Architecture</h3>
-        <p>
-          Behind broadcasts are custom technical pipelines, including stream tools, overlays, and Discord bots. The bots are privately run from Jack's own server and configured with custom commands to support the community and the channel.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== LORE & SAGA ARCHIVE ===================== -->
-<section class="section" id="lore">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">MinewdSMP History</span>
-      <h2>Interactive Lore &amp; Saga Archive</h2>
-      <p>
-        MinewdSMP is Jack's privately owned Minecraft server, which he runs, updates, and optimises himself. Its history brings together two earlier Realms into one unified world on a server, with the first Realm dating back nearly three years as of 2026. The world has developed its own shared history through community events, disputes, ceremonies, and ongoing storylines.
-      </p>
-    </div>
-
-    <div class="project-grid">
-      <div class="feature-card">
-        <span class="tag">Court Cases</span>
-        <h3>Community Courtroom</h3>
-        <p>MinewdSMP court cases turn player disputes into live, roleplay-driven events. A judge oversees proceedings while a prosecutor presents evidence, the defence responds, witnesses can be heard, and community members can serve as a jury. Screenshots and other records help build cases, and in some trials jurors vote using physical in-game items.</p>
-        <p><strong>The Case of Star:</strong> Star was accused of griefing multiple bases, including William's island, and stealing Shulker boxes containing other players' armour. With Star absent, Charlie presented evidence as prosecutor. The jury voted unanimously guilty, and Star was banned.</p>
-        <p><strong>The Case of Charlie:</strong> The first MinewdSMP court case to feature a practising lawyer, Nic, involved Charlie, who faced accusations involving the death of his horse Dinnerbone, alleged griefing, and restricted items such as bedrock. Prosecutor Yana argued the case, while Charlie and defence lawyer Nic, a practising lawyer, raised the “John Wick clause” and disputed how the rules applied. The outcome was a negotiated one-week banishment from his current zone, requiring him to relocate and establish a new settlement.</p>
-      </div>
-      <div class="feature-card">
-        <span class="tag">Sagas</span>
-        <h3>Server Conflicts &amp; Memorials</h3>
-        <p>Some incidents become longer-running sagas, while others bring the community together for a shared event. Crystal became known for repeated griefing and attempts to return on alternate accounts. No formal conviction took place because repeated incidents, ban evasion, and further damage made immediate moderation more practical than waiting for a trial. The saga remains one part of a much wider community story.</p>
-        <p><strong>Horsinho the 2nd's funeral:</strong> A funeral was held for a horse who had been with the server owner from the beginning. Jack built the church, grave, and portal in four days, adjusting the design to keep it simple and in line with the owner's wishes. Guests arrived in suits and tuxedos, Yana delivered a speech remembering the horse's bravery and love of flowers and open scenery, and attendees placed flowers around the grave or into the coffin. The ceremony mixed sincere remembrance with the server's usual chaotic humour.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== PLATFORMS & STREAMING ===================== -->
-<section class="section alt" id="youtube-gateway">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Watch &amp; Join In</span>
-      <h2>Find Minewdjhu</h2>
-      <p>Twitch is my preferred place to watch live. YouTube keeps the full streams and edited or segmented VODs available afterwards, while TikTok is home to short clips. The aim is to make it easy to follow along, catch up, and take part in the community.</p>
-    </div>
-    <div class="project-grid platform-grid">
-      <div class="feature-card"><span class="tag">Live Streaming</span><h3>Twitch</h3><p>My preferred viewing platform for live streams, chat, and community events.</p><p><a href="https://www.twitch.tv/minewdjhu" target="_blank" rel="noopener noreferrer">Watch twitch.tv/minewdjhu</a></p></div>
-      <div class="feature-card"><span class="tag">Full Streams &amp; Edits</span><h3>YouTube</h3><p>Full live VODs, segmented and edited VODs, and Shorts, so you can watch a whole stream or catch the best parts.</p><p><a href="https://www.youtube.com/@minewdjhu" target="_blank" rel="noopener noreferrer">Visit YouTube @minewdjhu</a></p></div>
-      <div class="feature-card"><span class="tag">Short-Form Video</span><h3>TikTok</h3><p>Short clips and highlights from streams, made for quick viewing.</p><p><a href="https://www.tiktok.com/@minewdjhuoff" target="_blank" rel="noopener noreferrer">Visit TikTok @minewdjhuoff</a></p></div>
-      
-    </div>
-    <div class="info-card-grid">
-      <article class="feature-card info-card">
-        <span class="tag">Live timetable</span>
-        <h2>Streaming Schedule</h2>
-        <p>Thursday, Friday, Saturday, and Monday, 8pm to 11pm UK time.</p>
-        <p>From October to December, there is also a seasonal Sunday Movie Night where viewers choose the film.</p>
-      </article>
-      <article class="feature-card info-card">
-        <span class="tag">Community impact</span>
-        <h2>Charity Streams</h2>
-        <p>I use my platforms to support charities through charity streams. During my first charity stream, I had around 550 YouTube subscribers, 70 Twitch followers, and 200 TikTok followers, and raised £75 for the cause.</p>
-        <p>The point is to use the community for something positive, not just entertainment.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== ABOUT JACK / CREATOR PHILOSOPHY ===================== -->
-<section class="section" id="philosophy">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Creator Philosophy</span>
-      <h2>About Jack &amp; The Method</h2>
-      <blockquote class="quote" style="margin: 0 auto; max-width: 800px;">
-        "Streams aren't supposed to be sterile infomercials; they're unscripted, highly flawed hangouts where half the fun is laughing through the tech failures live with chat."
-        <cite>- Jack Henderson</cite>
-      </blockquote>
-      <p style="text-align: center; margin-top: 1.5rem;">
-        Viewer experience is at the heart of the work. I build and maintain multiple projects, sometimes developing up to ten at once, because I want the Minewdjhu community to be somewhere people can do more than watch: they can join in, shape events, follow shared stories, and feel part of something. That includes charity streams that use the audience and platforms to support good causes.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== MANAGEMENT ===================== -->
-<section class="section alt" id="team">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Boarding Passes &middot; Crew</span>
-      <h2>Meet the Management</h2>
-      <p>
-        Minewdjhu Studios is run day-to-day by four managers who collectively
-        manage, coordinate, and organise streams.
-      </p>
-    </div>
-
-    <div class="team-grid">
-      <div class="pass">
-        <span class="code">MGT-01</span>
-        <h3>Murza</h3>
-        <span class="role">Networking Coordinator, Beauty Manager &amp; Social Media Editor/Promoter</span>
-        <div class="divider"></div>
-        <p>Builds connections, promotes my content, and manages the social media side of the team.</p>
-      </div>
-      <div class="pass">
-        <span class="code">MGT-03</span>
-        <h3>Calumn</h3>
-        <span class="role">Efficiency Manager, Audience Growth Promoter &amp; Production Moderator</span>
-        <div class="divider"></div>
-        <p>Organises production, directs money and resources towards streams, and promotes side projects by encouraging engagement and directing people towards them.</p>
-      </div>
-      <div class="pass">
-        <span class="code">MGT-04</span>
-        <h3>Patrick</h3>
-        <span class="role">Creative Development &amp; Community Engagement Manager</span>
-        <div class="divider"></div>
-        <p>Develops ideas for streams, videos, and additional projects that often become final content, while boosting interaction and interest across projects.</p>
-      </div>
-      <div class="pass">
-        <span class="code">MGT-02</span>
-        <h3>Yana</h3>
-        <span class="role">Head of Operations &amp; Moderation</span>
-        <div class="divider"></div>
-        <p>Oversees the other managers, assigns tasks, organises the team, keeps me on track, and makes major organisational decisions behind the scenes while remaining technically equal to the other managers.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== DOCUMENTS ===================== -->
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Documents on File</span>
-      <h2>Legal &amp; policy</h2>
-    </div>
-
-    <div class="docs">
-      <a href="privacy.html" class="docs-row">
-        <span class="docs-left">
-          <span class="doc-name">Privacy Policy</span><br>
-          <span class="doc-desc">What we collect &amp; how it's used</span>
-        </span>
-        <span style="display:flex;align-items:center;">
-          <span class="status">On File</span>
-          <span class="docs-arrow">&rarr;</span>
-        </span>
-      </a>
-      <a href="terms.html" class="docs-row">
-        <span class="docs-left">
-          <span class="doc-name">Terms of Service</span><br>
-          <span class="doc-desc">Rules for using our Services</span>
-        </span>
-        <span style="display:flex;align-items:center;">
-          <span class="status">On File</span>
-          <span class="docs-arrow">&rarr;</span>
-        </span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== CONTACT ===================== -->
-<section class="section alt" id="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <span class="eyebrow">Contact</span>
-      <h2>Get in touch</h2>
-      <p>Questions about Jack, the studio, or these policies can go here.</p>
-    </div>
-<ul class="contact-list">
-      <li>Email - <a href="mailto:minewdjhuoff@outlook.com">minewdjhuoff@outlook.com</a></li>
-      <li>Managed by - Murza, Yana, Calum &amp; Pat</li>
-      <li>YouTube - <a href="https://www.youtube.com/@minewdjhu" target="_blank" rel="noopener noreferrer">/minewdjhu</a></li>
-      <li>Twitch - <a href="https://www.twitch.tv/minewdjhu" target="_blank" rel="noopener noreferrer">minewdjhu</a></li>
-      <li>TikTok - <a href="https://www.tiktok.com/@minewdjhuoff" target="_blank" rel="noopener noreferrer">@minewdjhuoff</a></li>
-      <li>Instagram - <a href="https://www.instagram.com/minewdjhu" target="_blank" rel="noopener noreferrer">@minewdjhu</a></li>
-      <li>Discord - <a href="https://discord.gg/8HUw8Yy3ZR" target="_blank" rel="noopener noreferrer">Join the Minewdjhu community</a></li>
-    </ul>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap footer-row">
-    <span>&copy; 2026 Minewdjhu Studios. All rights reserved.</span>
-    <ul class="footer-links">
-      <li><a href="https://discord.gg/8HUw8Yy3ZR" target="_blank" rel="noopener noreferrer">Join the Discord</a></li>
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="terms.html">Terms of Service</a></li>
-    </ul>
-  </div>
-</footer>
-
+<footer><div class="wrap">
+ <div class="foot-grid">
+  <div><h4>Minewdjhu Studios</h4><p>Streaming that stays personal, however big it grows.</p></div>
+  <div><h4>Explore</h4><ul><li><a href="#story">Story</a></li><li><a href="#watch">Watch</a></li><li><a href="#playable">Playable</a></li><li><a href="#projects">Projects</a></li><li><a href="#team">Team</a></li></ul></div>
+  <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+  <div><h4>Follow</h4><ul><li><a href="https://www.twitch.tv/minewdjhu" rel="noopener">Twitch</a></li><li><a href="https://www.youtube.com/@minewdjhu" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@minewdjhuoff" rel="noopener">TikTok</a></li><li><a href="https://discord.gg/8HUw8Yy3ZR" rel="noopener">Discord</a></li></ul></div>
+ </div>
+ <p class="copy">&copy; 2026 Minewdjhu Studios. All rights reserved.</p>
+</div></footer>
+<script src="script.js" defer></script>
 </body>
 </html>
